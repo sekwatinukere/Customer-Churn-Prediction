@@ -1,7 +1,7 @@
 # Customer-Churn-Prediction
 
 ## Problem
-Customer churn — when a customer stops doing business with a company — directly impacts revenue and growth. Acquiring a new customer typically costs 5–7x more than retaining an existing one. This project builds a machine learning model to predict which customers are likely to churn, allowing the business to intervene early with targeted retention offers and reduce revenue loss.
+Customer churn — when a customer stops doing business with a company directly impacts revenue and growth. Acquiring a new customer typically costs 5–7x more than retaining an existing one. This project builds a machine learning model to predict which customers are likely to churn, allowing the business to intervene early with targeted retention offers and reduce revenue loss.
 
 ## Dataset
 The dataset used is the **Telco Customer Churn** dataset, containing 7,043 customer records from a telecommunications company. Each row represents a customer, and columns capture:
